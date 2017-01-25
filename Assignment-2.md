@@ -64,7 +64,7 @@ Brief instructions:
 7. For tasks of the form `find(o(1))` you don't know the location of the goal and so can't estimate H; in this case your search strategy should be breadth-first search so that you still find an optimal path. This could be achieved by setting H=0 for all children of the current position.
 
 ## Part 2: Identity crisis ##
-You know you are a famous actor or actress at the forthcoming Academy Awards ceremony, but you have forgotten who you are. Oracles can give you clues about your identity. `wp_library.pl` file located in `ailp/library` directory defines a Prolog interface to Wikipedia. For example, the following query lists all links found on a particular Wikipedia page:
+You know you are a famous actor or actress at the forthcoming Academy Awards ceremony, but you have forgotten who you are. Oracles can give you clues about your identity. The file `wp_library.pl` located in `ailp/library` directory defines a Prolog interface to Wikipedia. For example, the following query lists all links found on a particular Wikipedia page:
 
     ?- wp('Peter Flach',WT),wt_link(WT,L),writeln(L),fail.
     Sneek
@@ -96,7 +96,7 @@ You know you are a famous actor or actress at the forthcoming Academy Awards cer
 
 To run this assignment execute: `./ailp.pl assignment2 part2`. Every time `wp_library.pl` is loaded it will assert a random secret identity from among those enumerated by `actor/1`. You can find out information about this secret identity by means of `?-agent_ask_oracle(oscar,o(1),link,L).`, which will return a random link `L` from the secret identity's Wikipedia page (actually, from a specific subset enumerated by `link/1`).
 
-Your mission, should you choose to accept it, involves the implementation of a predicate `find_identity/1` (located in `assignment2_wp_12345.pl` file) which repeatedly calls `agent_ask_oracle(oscar,o(1),link,L)` and deduces the secret identity by a process of elimination. You can test your code by means of the query `?-test`, which iterates through all possible secret identities.
+Your mission, should you choose to accept it, involves the implementation of a predicate `find_identity/1` (located in the file `assignment2_wp_12345.pl`) which repeatedly calls `agent_ask_oracle(oscar,o(1),link,L)` and deduces the secret identity by a process of elimination. You can test your code by means of the query `?-test`, which iterates through all possible secret identities.
 
 **Hint:** with the given code to query Wikipedia this is easier than it may sound: my solution has less than 20 lines of Prolog code.
 
