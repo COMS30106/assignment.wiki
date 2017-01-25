@@ -7,7 +7,7 @@
 
 ## Running an assignment ##
 1. Change directory to the root folder (i.e. one that contains this *readme.md*).
-2. Update your **candidate number** (this is **neither** your *user id* nor your *student number*) in the `assignmentN_12345.pl` filename and `candidate_number/1` predicate in this file. <font color="red"><b>Failure to do so will result in loosing half of the marks!</b></font>
+2. Update your **candidate number** (this is **neither** your *user id* nor your *student number* but a five-digit number that you can find on your SAFE profile page) in the `assignmentN_12345.pl` filename and `candidate_number/1` predicate in this file. <font color="red"><b>This is part of the assignment spec and hence failure to adhere to this will lose you marks!</b></font>
 2. Start the assignment (if this doesn't work try `chmod +x asilp.pl` first) with `./ailp.pl assignmentN`:
     * `./ailp.pl assignment1` to start assignment1,
     * `./ailp.pl assignment2` to start assignment2.
