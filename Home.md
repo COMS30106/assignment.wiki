@@ -39,4 +39,4 @@
 | <del>`start/0`</del>    | `ailp_start_position/1`    |
 | <del>`stop/0`</del>     |                            |
 
-<font color="red"><b>Failure to comply with these will result in loosing half of the marks!</b></font>
+<font color="red"><b>Failure to comply with this will result in losing marks!</b></font>
