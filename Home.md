@@ -3,7 +3,7 @@
 1. You need the latest version of [this coursework](https://github.com/coms30106/assignment/releases/latest).
 2. You need a fairly up to date version of [SWI-Prolog](http://www.swi-prolog.org/download/stable).
 3. You need to be connected to the internet.
-4. There is a library file for each part of this assignment in `ailp/library` directory. Each assignment library `assignmentN_library.pl` (where N is assignment number) holds the functions you will use. YOU SHOULD NOT CHANGE THIS FILE.
+4. There is a library file for each part of this assignment in the `ailp/library` directory. Each assignment library `assignmentN_library.pl` (where N is assignment number) holds the functions you will use. YOU SHOULD NOT CHANGE THIS FILE.
 
 ## Running an assignment ##
 1. Change directory to the root folder (i.e. one that contains this *readme.md*).
