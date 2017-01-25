@@ -90,6 +90,7 @@ You know you are a famous actor or actress at the forthcoming Academy Awards cer
     Category:University of Twente alumni
     Category:Tilburg University alumni
     Category:Academics of the University of Bristol
+    false.
 
 (Note: this is a particular Prolog technique called a **failure-driven loop**.)
 
