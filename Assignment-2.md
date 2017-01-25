@@ -66,30 +66,30 @@ Brief instructions:
 ## Part 2: Identity crisis ##
 You know you are a famous actor or actress at the forthcoming Academy Awards ceremony, but you have forgotten who you are. Oracles can give you clues about your identity. `wp_library.pl` file located in `ailp/library` directory defines a Prolog interface to Wikipedia. For example, the following query lists all links found on a particular Wikipedia page:
 
-?- wp('Peter Flach',WT),wt_link(WT,L),writeln(L),fail.
-Sneek
-University of Bristol
-Sneek
-Computer science
-Professor
-Artificial Intelligence
-Department of Computer Science, University of Bristol
-University of Bristol
-Universiteit Twente
-PhD
-Universiteit van Tilburg
-data mining
-machine learning
-Category:1961 births
-Category:Living people
-Category:Artificial intelligence researchers
-Category:Dutch computer scientists
-Category:British computer scientists
-Category:Machine learning researchers
-Category:People from Sneek
-Category:University of Twente alumni
-Category:Tilburg University alumni
-Category:Academics of the University of Bristol
+    ?- wp('Peter Flach',WT),wt_link(WT,L),writeln(L),fail.
+    Sneek
+    University of Bristol
+    Sneek
+    Computer science
+    Professor
+    Artificial Intelligence
+    Department of Computer Science, University of Bristol
+    University of Bristol
+    Universiteit Twente
+    PhD
+    Universiteit van Tilburg
+    data mining
+    machine learning
+    Category:1961 births
+    Category:Living people
+    Category:Artificial intelligence researchers
+    Category:Dutch computer scientists
+    Category:British computer scientists
+    Category:Machine learning researchers
+    Category:People from Sneek
+    Category:University of Twente alumni
+    Category:Tilburg University alumni
+    Category:Academics of the University of Bristol
 
 (Note: this is a particular Prolog technique called a **failure-driven loop**.)
 
