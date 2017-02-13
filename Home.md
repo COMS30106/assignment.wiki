@@ -11,7 +11,7 @@
 2. Start the assignment (if this doesn't work try `chmod +x asilp.pl` first) with `./ailp.pl assignmentN`:
     * `./ailp.pl assignment1` to start assignment1,
     * `./ailp.pl assignment2` to start assignment2.
-3. Consult the file with your answers, e.g. `[assignmentN_12345]`.
+3. The file with your answers, e.g. `assignment1_12345.pl`, will be consulted automatically.
 4. Start solving the assignment.
     * To start the web server type command `start.`. This will give you an option to open a browser. Press Enter or type `Y`.
     * Go to the web browser and press the *Run* button.
