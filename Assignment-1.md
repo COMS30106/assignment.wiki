@@ -86,7 +86,7 @@ Answer example: `q4b([p(1, 1), p(1, 2), p(2, 2), p(2, 3)]).`
 Give the first full path covering the whole grid found by the agent.  
 *Hint:* you may want to disable the visualisation to speed things up, type the following into Prolog interpreter:
 ```
-retract(headless(false)), assertz(headless(true)).
+toggle_switch(headless).
 ```
  
 Answer example: `q4c([p(1, 1), p(2, 1), p(3, 1), p(4, 1)]).`
