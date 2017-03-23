@@ -117,6 +117,13 @@ You will need to navigate a dynamic world, as some of the obstacles, oracles and
 Brief instructions:
 
 1. To run the assignment execute: `./ailp.pl assignment2 part4`.
+    ```
+    start. % press start in the web browser
+    join_game(G).
+    % if you want more than one player open another terminal window, run assignment2 part4 and execute `join_game(G).`
+    reset_game.
+    start_game.
+    ```
 2. One change is that the code can accommodate multiple agents. Communication with the world model is therefore now via HTTP. See *part 4* section of the `ailp/library/oscar_library.pl` file, which explains the API and contains *shell* with some added commands.
 3. Another change is that the objects in the world can move around in a random fashion. The parameters controlling this can be changed in the file `ailp/library/game_predicates.pl`.
 4. `assignment2_12345.pl` contains the same simple backtracking search algorithm given before.
