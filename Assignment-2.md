@@ -6,11 +6,24 @@ This assignment is to be carried out in groups of two or three students (please 
 1. The only Prolog files to be submitted are `assignment2_12345.pl` and `assignment2_wp_12345.pl` (where `12345` is candidate number of chosen group member).
 2. If you aim for a mark of 70% you do not need to submit anything else. We will test your program on a number of random configurations, and you will get 70% if (for each not satisfied requirement we will deduct marks pro-rata):
     1. your program solves most of them,
-    2. without running out of fuel,
+    2. **without running out of fuel**,
     3. following more-or-less shortest paths,
     4. on grid sizes that are slightly larger or smaller than 20, and
     5. without relying on the internals of the provided library.
 3. Additional marks can be gained by doing the optional part. If you want to claim additional marks, please submit a short report in PDF explaining what you have done to merit them.
+
+
+### Caveats ###
+1. Your agent should not run out of energy when traveling the grid world with `solve_task/2` predicate and discovering identity with `find_identity/1`.
+2. Running your code should not require calling `init_memory`-ish predicate before any other predicate.
+3. The following predicates should be implemented in each part (**you must not change their arity**):
+
+part | required predicates
+-----|--------------------
+1    | `solve_task/2`
+2    | `find_identity/2`
+3    | `solve_task/2`, `find_identity/2`
+4    | `solve_task/2`, `find_identity/2`
 
 ## Part 1: Getting around ##
 You need to be able to navigate a space populated by obstacles. Every move depletes your energy and so you frequently need to visit a charging station for a top-up. A basic depth-first search strategy is given but you need to improve this to get around efficiently.
