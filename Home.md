@@ -15,14 +15,16 @@
 4. Start solving the assignment.
     * To start the web server type command `start.`. This will give you an option to open a browser. Press Enter or type `Y`.
     * Go to the web browser and press the *Run* button.
-    * To start with a fresh board type `reset.`.
+    * To start with a fresh board type:
+        - `reset.` for assignment 1, or
+        - `ailp_reset.` for assignment 2.
     * To stop the web server type command `stop.`.
     * Don't forget to use `make.` and `reset.` when you have made changes to the code.
 
 ## Important notes ##
 * Place all your code in the designated `assignmentN_12345.pl` file.
 * Do **not** change the library files unless otherwise instructed.
-* Do not use `start/0`, `stop/0` and `reset/0` predicates in your answers.
+* Do not use `start/0`, `stop/0`, `reset/0` and `ailp_reset/0` predicates in your answers.
 * In your answers you can only use predicates from the *library* which are exported in the module definition (see the list below).
 
 | Assignment 1            | Assignment 2               |
