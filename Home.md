@@ -40,5 +40,7 @@
 | `next/1`                | `ailp_reset/0`             |
 | <del>`start/0`</del>    | `ailp_start_position/1`    |
 | <del>`stop/0`</del>     |                            |
+| `toggle_switch/1`       |                            |
+| `get_switch/2`          |                            |
 
 <font color="red"><b>Failure to comply with this will result in losing marks!</b></font>
