@@ -124,7 +124,8 @@ Now you need to adapt `find_identity/1` to work in the grid world. Running the a
 
 1. Run the assignment with `./ailp.pl assignment2 part3`.
 2. Modify `find_identity/1` to navigate around the grid world, find oracles and ask for random links.
-3. It is a good idea for your agent to maintain an internal memory of where it has seen oracles and charging stations, so that it can easily navigate to the nearest charging station and (unvisited) oracles. In my example this internal memory is reset using `init_oscar_memory/0`.
+3. It is a good idea for your agent to maintain an internal memory of where it has seen oracles and charging stations, so that it can easily navigate to the nearest charging station and (unvisited) oracles. 
+<!--In my example this internal memory is reset using `init_oscar_memory/0`.-->
 4. The only change to the `oscar_library.pl` API is an added predicate `agent_check_oracle/2` which succeeds if your agent (`oscar`) has already queried this oracle.
 5. The worlds are entirely randomly generated, which means that some worlds are unsolvable (e.g., you may not be able to leave the starting position). Also, the oracles are independent and are likely to give you a link you already knew, so sometimes you don't know your identity even after visiting all oracles.
 
