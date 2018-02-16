@@ -36,32 +36,35 @@ Brief instructions:
 3. Update your candidate number in both filename and `candidate_number/1` predicate inside the file.
 4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board:
 
-        ? reset.
-        ? find(o(1)).
-        ! [cost(5),depth(5)]
-        ? ask(o(1),'What is the meaning of life, the universe and everything?').
-        ! 42
-        ? go(p(7,7)).
-        ! [cost(9),depth(9)]
-        ? energy.
-        ! current_energy(66)
-        ? position.
-        ! current_position(p(7,7))
-        ? go(p(10,10)).
-        ! This failed.
-        ? energy.
-        ! current_energy(0)
-        ? position.
-        ! current_position(p(20,8))
-        ? call(map_adjacent(p(20,8),P,O)).
-        ! map_adjacent(p(20,8),p(20,9),c(3))
-        ? topup(c(3)).
-        ? energy.
-        ! current_energy(80)
-        ? go(p(10,10)).
-        ! This failed.
-        ? energy.
-        ! current_energy(0)
+		? reset.
+		! ok
+		? find(o(1)).
+		! [cost(5),depth(5)]
+		? ask(o(1),'What is the meaning of life, the universe and everything?').
+		! 42
+		? go(p(7,7)).
+		! [cost(9),depth(9)]
+		? energy.
+		! current_energy(76)
+		? position.
+		! current_position(p(7,7))
+		? go(p(19,9)).
+		! [cost(64),depth(64)]
+		? energy.
+		! current_energy(12)
+		? position.
+		! current_position(p(19,9))
+		? call(map_adjacent(p(20,8),P,O)).
+		! map_adjacent(p(20,8),p(20,9),c(3))
+		! map_adjacent(p(20,8),p(20,7),empty)
+		! map_adjacent(p(20,8),p(19,8),empty)
+		? topup(c(3)).
+		? energy.
+		! current_energy(100)
+		? go(p(10,10)).
+		! This failed.
+		? energy.
+		! current_energy(0)
 
 5. The file `ailp/library/oscar_library.pl` defines the predicates you can use (see the module declaration at the top). Don't change this file and don't change any of the `internal_*` predicates.
 6. The given grid world is 20 by 20, has four charging stations, one oracle and about 80 obstacles. Locations and numbers may change when testing your code. Adapt the predicate `init_things/0` if you want to generate your own random configurations of obstacles for testing purposes.
