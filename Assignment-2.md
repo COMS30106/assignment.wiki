@@ -117,7 +117,8 @@ Your mission, should you choose to accept it, involves the implementation of a p
 **Hint:** with the given code to query Wikipedia this is easier than it may sound: my solution has less than 20 lines of Prolog code.
 
 ## Part 3: Identity crisis, continued ##
-Now you need to adapt `find_identity/1` to work in the grid world. Running the assignment with `./ailp.pl assignment2 part3` will create random 20 by 20 grid worlds with 10 oracles, 2 charging stations and up to 100 obstacles. You can get a random link from each oracle that will help you to deduce the secret identity as before. The catch is that each oracle can be queried only once. Furthermore, querying the oracle costs 10 units of energy, so you need to keep your energy levels topped up (at the start and after each top-up your energy level is 100). Here is a QuickTime video to demonstrate the main idea: [`oscar480.mov`](https://www.cs.bris.ac.uk/Teaching/Resources/COMS30106/labs/assignment2/oscar480.mov).
+Now you need to adapt `find_identity/1` to work in the grid world. Running the assignment with `./ailp.pl assignment2 part3` will create random 20 by 20 grid worlds with 10 oracles, 2 charging stations and up to 100 obstacles. You can get a random link from each oracle that will help you to deduce the secret identity as before. The catch is that each oracle can be queried only once. Furthermore, querying the oracle costs 10 units of energy, so you need to keep your energy levels topped up (at the start and after each top-up your energy level is 100). 
+<!--Here is a QuickTime video to demonstrate the main idea: [`oscar480.mov`](https://www.cs.bris.ac.uk/Teaching/Resources/COMS30106/labs/assignment2/oscar480.mov).-->
 
 **Hints:**
 
