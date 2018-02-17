@@ -137,14 +137,13 @@ Now you need to adapt `find_identity/1` to work in the grid world. Running the a
 ## Part 4: Optional (30%) ##
 You will need to navigate a dynamic world, as some of the obstacles, oracles and charging stations may be moving around, and the world may contain additional agents. It is likely that your previous A\* search will fail whenever the agent finds its planned path blocked by a moved object or another agent. So the minimum I'm looking for here is robustness in your search and the ability to re-plan when necessary. Being able to work with multiple agents is a bonus.
 
-Brief instructions:
-
 1. To run the assignment execute: `./ailp.pl assignment2 part4`.
     ```
     start. % press start in the web browser
     join_game(G).
-    % if you want more than one agent open another terminal window, run assignment2 part4 and execute `join_game(G).`
-    reset_game.
+    % if you want more than one agent open another terminal window, 
+    % run assignment2 part4 and execute `join_game(G).`
+    reset_game. % after this no further agents can join
     start_game.
     ```
 2. Objects in the world can move around in a random fashion. The parameters controlling this can be changed in the file `ailp/library/game_predicates.pl`.
