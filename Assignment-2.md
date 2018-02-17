@@ -2,6 +2,8 @@
 This assignment is to be carried out in groups of two or three students (please record the composition of your group via the online form announced on Blackboard before starting the assignment). 
 The assignment consists of three parts and an optional part, described below.
 
+**Note:** part 1 and 2 of this assignment are independent so if you have troubles solving part 1 you can move on to part 2 and then return to part 1.
+
 ## Submission and marking guidelines ##
 
 1. The only Prolog files to be submitted are `assignment2_12345.pl` and `assignment2_wp_12345.pl` (where `12345` is your candidate number -- all group members need to submit).
@@ -32,12 +34,12 @@ You need to be able to navigate a two-dimensional grid world populated by obstac
 
 Brief instructions:
 
-1. Download the latest coursework file [here](https://github.com/COMS30106/assignment/releases/latest) to get started, unzip it and go to the root directory. **Do not move or rename any files.**
+1. Download the latest coursework file [here](https://github.com/COMS30106/assignment/releases/latest) to get started, unzip it and go to the root directory. **Do not move or rename any files other than changing the candidate number in the answer files.**
 2. To run this assignment execute: `./ailp.pl assignment2 part1`.
 2. The file `assignment2_12345.pl`contains a simple backtracking search predicate `solve_task/2`; you need to change this to apply A\* search.
 3. Update your candidate number in both filename and the `candidate_number/1` predicate at the top of the file.
-4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. Typing `help.` in the shell gives you a list of shell commands and their Prolog equivalents. 
-5. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board (you can reproduce this sequence of commands in the shell by typing `demo.`):
+4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `shell.`), although you don't have to use it. Typing `help.` in the shell gives you a list of shell commands and their Prolog equivalents. 
+5. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` (which corresponds to Prolog's `reset_game.`) the board (you can reproduce this sequence of commands in the shell by typing `demo.`):
 
 		? reset.
 		! ok
@@ -115,9 +117,9 @@ You know you are a famous actor or actress at the forthcoming Academy Awards cer
 
 (Note: this is a particular Prolog technique called a **failure-driven loop**.)
 
-To run this assignment execute: `./ailp.pl assignment2 part2`. Every time `wp_library.pl` is loaded it will assert a random secret identity from among those enumerated by `actor/1`. You can find out information about this secret identity by means of `?-agent_ask_oracle(oscar,o(1),link,L).`, which will return a random link `L` from the secret identity's Wikipedia page (actually, from a specific subset enumerated by `link/1`).
+To run this assignment execute: `./ailp.pl assignment2 part2`. Every time `wp_library.pl` is loaded it will assert a random secret identity from among those enumerated by `actor/1`. You can find out information about this secret identity by means of `agent_ask_oracle(oscar,o(1),link,L).`, which will return a random link `L` from the secret identity's Wikipedia page (actually, from a specific subset enumerated by `link/1`).
 
-Your mission, should you choose to accept it, involves the implementation of a predicate `find_identity/1` (located in the file `assignment2_wp_12345.pl`) which repeatedly calls `agent_ask_oracle(oscar,o(1),link,L)` and deduces the secret identity by a process of elimination. You can test your code by means of the query `?-test`, which iterates through all possible secret identities.
+Your mission, should you choose to accept it, involves the implementation of a predicate `find_identity/1` (located in the file `assignment2_wp_12345.pl`) which repeatedly calls `agent_ask_oracle(oscar,o(1),link,L)` and deduces the secret identity by a process of elimination. You can test your code by means of the query `test.`, which iterates through all possible secret identities.
 
 **Hint:** with the given code to query Wikipedia this is easier than it may sound: my solution has less than 20 lines of Prolog code.
 
