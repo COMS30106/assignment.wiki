@@ -1,6 +1,6 @@
 # Assignment 2 #
 This assignment is to be carried out in groups of two or three students (please record the composition of your group via the online form announced on Blackboard before starting the assignment). 
-The assignment consists of four parts, described below.
+The assignment consists of three parts and an optional part, described below.
 
 ## Submission and marking guidelines ##
 
@@ -14,10 +14,8 @@ The assignment consists of four parts, described below.
 3. Additional marks can be gained by doing the optional part. If you want to claim additional marks, please submit a short report in PDF explaining what you have done to merit them.
 
 
-### Caveats ###
-1. Your agent should not run out of energy when traveling the grid world with `solve_task/2` predicate and discovering identity with `find_identity/1`.
-2. Running your code should not require calling `init_memory`-ish predicate before any other predicate.
-3. The following predicates should be implemented in each part (**you must not change their arity**):
+### Further requirements ###
+1. The following predicates should be implemented in each part (**you must not change their arity**):
 
 part | required predicates
 -----|--------------------
@@ -25,6 +23,9 @@ part | required predicates
 2    | `find_identity/2`
 3    | `solve_task/2`, `find_identity/2`
 4    | `solve_task/2`, `find_identity/2`
+
+2. After setting up the grid world in the standard way (`start/0`, `join_game/1`, `reset_game/0`, `start_game/0`), running your code should not require calling any other predicates except these predicates.
+3. Your agent should not run out of energy when traveling the grid world with `solve_task/2` and discovering its identity with `find_identity/1`.
 
 ## Part 1: Getting around ##
 You need to be able to navigate a space populated by obstacles. Every move depletes your energy and so you frequently need to visit a charging station for a top-up. A basic depth-first search strategy is given but you need to improve this to get around efficiently.
