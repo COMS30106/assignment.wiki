@@ -17,30 +17,30 @@
     * Go to the web browser and press the *Run* button.
     * To start with a fresh board type:
         - `reset.` for assignment 1, or
-        - `ailp_reset.` for assignment 2.
+        - `join_game(A).`, `reset_game.` and finally `start_game.` for assignment 2.
     * To stop the web server type command `stop.`.
-    * Don't forget to use `make.` and `reset.` when you have made changes to the code.
+    * Don't forget to use `make.` and `reset.` or `reset_game.` when you have made changes to the code.
 
 ## Important notes ##
 * Place all your code in the designated `assignmentN_12345.pl` file.
 * Do **not** change the library files unless otherwise instructed.
-* Do not use `start/0`, `stop/0`, `reset/0` and `ailp_reset/0` predicates in your answers.
+* Do not use `start/0`, `stop/0`, `reset/0`, `join_game/1`, `reset_game/0` and `start_game/0` predicates in your answers.
 * In your answers you can only use predicates from the *library* which are exported in the module definition (see the list below).
 
-| Assignment 1            | Assignment 2               |
-| ----------------------- | -------------------------- |
-| `ailp_show_move/2`      | `map_adjacent/3`           |
-| `ailp_start_position/1` | `map_distance/3`           |
-| `ailp_show_complete/0`  | `agent_do_move/2`          |
-| `ailp_grid_size/1`      | `agent_do_moves/2`         |
-| <del>`reset/0`</del>    | `agent_current_energy/2`   |
-| `complete/1`            | `agent_current_position/2` |
-| `new_pos/3`             | `agent_topup_energy/2`     |
-| `m/1`                   | `agent_ask_oracle/4`       |
-| `next/1`                | `ailp_reset/0`             |
-| <del>`start/0`</del>    | `ailp_start_position/1`    |
-| <del>`stop/0`</del>     |                            |
-| `toggle_switch/1`       |                            |
-| `get_switch/2`          |                            |
+| Assignment 1            | Assignment 2 -- part 1, 3 and 4 | Assignment 2 -- part 2    |
+| ----------------------- | ------------------------------- | ------------------------- |
+| `ailp_show_move/2`      | `map_adjacent/3`                | `wp/1`                    |
+| `ailp_start_position/1` | `map_distance/3`                | `wp/2`                    |
+| `ailp_show_complete/0`  | `shell/0`                       | `wt_link/2`               |
+| `ailp_grid_size/1`      | `say/2`                         | `actor/1`                 |
+| `complete/1`            | `query_world/2`                 | `link/1`                  |
+| `new_pos/3`             | `possible_query/2`              | `init_identity/0`         |
+| `m/1`                   | `my_agent/1`                    | `test/0`                  |
+| `next/1`                | <del>`start/0`</del>            | `agent_ask_oracle/4`      |
+| <del>`start/0`</del>    | <del>`stop/0`</del>             |                           |
+| <del>`stop/0`</del>     | <del>`join_game/1`</del>        |                           |
+| <del>`reset/0`</del>    | <del>`reset_game/0`</del>       |                           |
+| `toggle_switch/1`       | <del>`start_game/0`</del>       |                           |
+| `get_switch/2`          | <del>`leave_game/0`</del>       |                           |
 
 <font color="red"><b>Failure to comply with this will result in losing marks!</b></font>
