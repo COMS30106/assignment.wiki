@@ -56,10 +56,11 @@ Brief instructions:
 		! current_energy(12)
 		? position.
 		! current_position(p(19,9))
-		? call(map_adjacent(p(20,8),P,O)).
-		! map_adjacent(p(20,8),p(20,9),c(3))
-		! map_adjacent(p(20,8),p(20,7),empty)
-		! map_adjacent(p(20,8),p(19,8),empty)
+		? call(map_adjacent(p(19,9),P,O)).
+		! map_adjacent(p(19,9),p(19,10),empty)
+		! map_adjacent(p(19,9),p(20,9),c(3))
+		! map_adjacent(p(19,9),p(19,8),empty)
+		! map_adjacent(p(19,9),p(18,9),t(48))
 		? topup(c(3)).
 		? energy.
 		! current_energy(100)
