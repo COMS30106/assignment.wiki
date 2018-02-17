@@ -37,7 +37,7 @@ Brief instructions:
 2. The file `assignment2_12345.pl`contains a simple backtracking search predicate `solve_task/2`; you need to change this to apply A\* search.
 3. Update your candidate number in both filename and the `candidate_number/1` predicate at the top of the file.
 4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. Typing `help.` in the shell gives you a list of shell commands and their Prolog equivalents. 
-5. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board:
+5. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board (you can reproduce this sequence of commands in the shell by typing `demo.`):
 
 		? reset.
 		! ok
@@ -69,8 +69,6 @@ Brief instructions:
 		! This failed.
 		? energy.
 		! current_energy(0)
-
-You can reproduce this sequence of commands in the shell by typing `demo.`.
 
 7. Querying the grid world happens through http by means of the predicate `query_world/2`. 
 `possible_query/2` in the file `ailp/library/oscar_library.pl` defines the predicates you can use (see the module declaration at the top). Don't change this file!
