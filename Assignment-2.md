@@ -24,7 +24,7 @@ part | required predicates
 3    | `solve_task/2`, `find_identity/2`
 4    | `solve_task/2`, `find_identity/2`
 
-2. After setting up the grid world in the standard way (`start/0`, `join_game/1`, `reset_game/0`, `start_game/0`), running your code should not require calling any other predicates except the predicates under 1.
+2. You need to set up the grid world by calling `start/0`, `join_game/1`, `reset_game/0`, and `start_game/0`). After this, running your code should not require calling any other predicates except the predicates under 1.
 3. Your agent should not run out of energy when traveling the grid world with `solve_task/2` and discovering its identity with `find_identity/1`.
 
 ## Part 1: Getting around ##
@@ -36,7 +36,8 @@ Brief instructions:
 2. To run this assignment execute: `./ailp.pl assignment2 part1`.
 2. The file `assignment2_12345.pl`contains a simple backtracking search predicate `solve_task/2`; you need to change this to apply A\* search.
 3. Update your candidate number in both filename and the `candidate_number/1` predicate at the top of the file.
-4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board:
+4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. Typing `help.` in the shell gives you a list of shell commands and their Prolog equivalents. 
+5. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board:
 
 		? reset.
 		! ok
@@ -69,8 +70,10 @@ Brief instructions:
 		? energy.
 		! current_energy(0)
 
-5. The file `ailp/library/oscar_library.pl` defines the predicates you can use (see the module declaration at the top). Don't change this file and don't change any of the `internal_*` predicates.
-6. The given grid world is 20 by 20, has four charging stations, one oracle and about 80 obstacles. Locations and numbers may change when testing your code. Adapt the predicate `init_things/0` if you want to generate your own random configurations of obstacles for testing purposes.
+You can reproduce this sequence of commands in the shell by typing `demo.`.
+6. Querying the grid world happens through http by means of the predicate `query_world/2`. 
+`possible_query/2` in the file `ailp/library/oscar_library.pl` defines the predicates you can use (see the module declaration at the top). Don't change this file!
+7. The given grid world is 20 by 20, has four charging stations, one oracle and about 80 obstacles. Locations and numbers may change when testing your code. In part 3 the grid worlds will be randomly generated.
 
 **Hints:**
 
