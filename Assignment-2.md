@@ -71,9 +71,10 @@ Brief instructions:
 		! current_energy(0)
 
 You can reproduce this sequence of commands in the shell by typing `demo.`.
-6. Querying the grid world happens through http by means of the predicate `query_world/2`. 
+
+7. Querying the grid world happens through http by means of the predicate `query_world/2`. 
 `possible_query/2` in the file `ailp/library/oscar_library.pl` defines the predicates you can use (see the module declaration at the top). Don't change this file!
-7. The given grid world is 20 by 20, has four charging stations, one oracle and about 80 obstacles. Locations and numbers may change when testing your code. In part 3 the grid worlds will be randomly generated.
+8. The given grid world is 20 by 20, has four charging stations, one oracle and about 80 obstacles. Locations and numbers may change when testing your code. In part 3 the grid worlds will be randomly generated.
 
 **Hints:**
 
