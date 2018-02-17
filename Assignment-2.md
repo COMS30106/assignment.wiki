@@ -135,7 +135,7 @@ Now you need to adapt `find_identity/1` to work in the grid world. Running the a
 5. The worlds are entirely randomly generated, which means that some worlds are unsolvable (e.g., you may not be able to leave the starting position). Also, the oracles are independent and often give you a link you already knew, so sometimes you don't know your identity even after visiting all oracles.
 
 ## Part 4: Optional (30%) ##
-You will need to navigate a dynamic world, as some of the obstacles, oracles and charging stations may be moving around, and the world may contain additional agents. It is likely that your previous A\* search will fail whenever the agent finds its planned path blocked by a moved object or another agent. So the minimum I'm looking for here is robustness in your search and the ability to re-plan when necessary. Being able to work with multiple agents is a bonus.
+You will need to navigate a dynamic world, as some of the obstacles, oracles and charging stations may be moving around, and the world may contain additional agents. It is likely that your previous A\* search will fail whenever the agent finds its planned path blocked by a moved object or another agent. So the minimum I'm looking for here is robustness in your search and the ability to re-plan when necessary. 
 
 1. To run the assignment execute: `./ailp.pl assignment2 part4`.
     ```
