@@ -1,9 +1,10 @@
 # Assignment 2 #
-This assignment is to be carried out in groups of two or three students (please record the composition of your group via supplied Google Form before starting the assignment). It consists of three parts and an optional part, described below.
+This assignment is to be carried out in groups of two or three students (please record the composition of your group via the online form announced on Blackboard before starting the assignment). 
+The assignment consists of four parts, described below.
 
 ## Submission and marking guidelines ##
 
-1. The only Prolog files to be submitted are `assignment2_12345.pl` and `assignment2_wp_12345.pl` (where `12345` is candidate number of chosen group member).
+1. The only Prolog files to be submitted are `assignment2_12345.pl` and `assignment2_wp_12345.pl` (where `12345` is your candidate number -- all group members need to submit).
 2. If you aim for a mark of 70% you do not need to submit anything else. We will test your program on a number of random configurations, and you will get 70% if (for each not satisfied requirement we will deduct marks pro-rata):
     1. your program solves most of them,
     2. **without running out of fuel**,
