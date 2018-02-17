@@ -27,7 +27,7 @@ part | required predicates
 2. You need to set up the grid world by calling `start/0`, `join_game/1`, `reset_game/0`, and `start_game/0`). After this, running your code should not require calling any other predicates except the predicates under 1.
 3. Your agent should not run out of energy when traveling the grid world with `solve_task/2` and discovering its identity with `find_identity/1`.
 
-## Part 1: Getting around ##
+## Part 1: Getting around (40%) ##
 You need to be able to navigate a two-dimensional grid world populated by obstacles. Every move depletes your energy and so you frequently need to visit a charging station for a top-up. A basic depth-first search strategy is given but you need to improve this to get around efficiently.
 
 Brief instructions:
@@ -84,8 +84,8 @@ Brief instructions:
 6. I find it generally easiest to maintain both F- and G-values for each node on the agenda, which would lead to the structure `[c(F,G,Pos)|RPath]`. You are free to modify these functors, as long as you do it consistently; as Prolog is an untyped language these functors are "declared" by usage.
 7. For tasks of the form `find(o(1))` you don't know the location of the goal and so can't estimate H; in this case your search strategy should be breadth-first search so that you still find an optimal path. This could be achieved by setting H=0 for all children of the current position.
 
-## Part 2: Identity crisis ##
-You know you are a famous actor or actress at the forthcoming Academy Awards ceremony, but you have forgotten who you are. Oracles can give you clues about your identity. The file `wp_library.pl` located in `ailp/library` directory defines a Prolog interface to Wikipedia. For example, the following query lists all links found on a particular Wikipedia page:
+## Part 2: Identity crisis (10%) ##
+You know you are a famous actor or actress at the forthcoming Academy Awards ceremony -- but you have forgotten which one! Oracles can give you clues about your identity. The file `wp_library.pl` located in the `ailp/library` directory defines a Prolog interface to Wikipedia. For example, the following query lists all links found on a particular Wikipedia page:
 
     ?- wp('Peter Flach',WT),wt_link(WT,L),writeln(L),fail.
     Sneek
@@ -121,7 +121,7 @@ Your mission, should you choose to accept it, involves the implementation of a p
 
 **Hint:** with the given code to query Wikipedia this is easier than it may sound: my solution has less than 20 lines of Prolog code.
 
-## Part 3: Identity crisis, continued ##
+## Part 3: Identity crisis, continued (20%) ##
 Now you need to adapt `find_identity/1` to work in the grid world. Running the assignment with `./ailp.pl assignment2 part3` will create random 20 by 20 grid worlds with 10 oracles, 2 charging stations and up to 100 obstacles. You can get a random link from each oracle that will help you to deduce the secret identity as before. The catch is that each oracle can be queried only once. Furthermore, querying the oracle costs 10 units of energy, so you need to keep your energy levels topped up (at the start and after each top-up your energy level is 100). 
 <!--Here is a QuickTime video to demonstrate the main idea: [`oscar480.mov`](https://www.cs.bris.ac.uk/Teaching/Resources/COMS30106/labs/assignment2/oscar480.mov).-->
 
@@ -131,10 +131,10 @@ Now you need to adapt `find_identity/1` to work in the grid world. Running the a
 2. Modify `find_identity/1` to navigate around the grid world, find oracles and ask for random links.
 3. It is a good idea for your agent to maintain an internal memory of where it has seen oracles and charging stations, so that it can easily navigate to the nearest charging station and (unvisited) oracles. 
 <!--In my example this internal memory is reset using `init_oscar_memory/0`.-->
-4. The only change to the `oscar_library.pl` API is an added predicate `agent_check_oracle/2` which succeeds if your agent (`oscar`) has already queried this oracle.
-5. The worlds are entirely randomly generated, which means that some worlds are unsolvable (e.g., you may not be able to leave the starting position). Also, the oracles are independent and are likely to give you a link you already knew, so sometimes you don't know your identity even after visiting all oracles.
+4. The `query_world/2` API includes an `agent_check_oracle` query which succeeds if your agent has already queried this oracle.
+5. The worlds are entirely randomly generated, which means that some worlds are unsolvable (e.g., you may not be able to leave the starting position). Also, the oracles are independent and often give you a link you already knew, so sometimes you don't know your identity even after visiting all oracles.
 
-## Part 4: Optional ##
+## Part 4: Optional (30%) ##
 You will need to navigate a dynamic world, as some of the obstacles, oracles and charging stations may be moving around, and the world may contain additional agents. It is likely that your previous A\* search will fail whenever the agent finds its planned path blocked by a moved object or another agent. So the minimum I'm looking for here is robustness in your search and the ability to re-plan when necessary. Being able to work with multiple agents is a bonus.
 
 Brief instructions:
@@ -143,11 +143,8 @@ Brief instructions:
     ```
     start. % press start in the web browser
     join_game(G).
-    % if you want more than one player open another terminal window, run assignment2 part4 and execute `join_game(G).`
+    % if you want more than one agent open another terminal window, run assignment2 part4 and execute `join_game(G).`
     reset_game.
     start_game.
     ```
-2. One change is that the code can accommodate multiple agents. Communication with the world model is therefore now via HTTP. See *part 4* section of the `ailp/library/oscar_library.pl` file, which explains the API and contains *shell* with some added commands.
-3. Another change is that the objects in the world can move around in a random fashion. The parameters controlling this can be changed in the file `ailp/library/game_predicates.pl`.
-4. `assignment2_12345.pl` contains the same simple backtracking search algorithm given before.
-5. The main steps to get your own code working with this involve changing calls like `agent_current_position(Agent,Pos)` to `query_world(agent_current_position,[Agent,Pos])`.
+2. Objects in the world can move around in a random fashion. The parameters controlling this can be changed in the file `ailp/library/game_predicates.pl`.
