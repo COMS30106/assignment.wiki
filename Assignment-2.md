@@ -24,18 +24,18 @@ part | required predicates
 3    | `solve_task/2`, `find_identity/2`
 4    | `solve_task/2`, `find_identity/2`
 
-2. After setting up the grid world in the standard way (`start/0`, `join_game/1`, `reset_game/0`, `start_game/0`), running your code should not require calling any other predicates except these predicates.
+2. After setting up the grid world in the standard way (`start/0`, `join_game/1`, `reset_game/0`, `start_game/0`), running your code should not require calling any other predicates except the predicates under 1.
 3. Your agent should not run out of energy when traveling the grid world with `solve_task/2` and discovering its identity with `find_identity/1`.
 
 ## Part 1: Getting around ##
-You need to be able to navigate a space populated by obstacles. Every move depletes your energy and so you frequently need to visit a charging station for a top-up. A basic depth-first search strategy is given but you need to improve this to get around efficiently.
+You need to be able to navigate a two-dimensional grid world populated by obstacles. Every move depletes your energy and so you frequently need to visit a charging station for a top-up. A basic depth-first search strategy is given but you need to improve this to get around efficiently.
 
 Brief instructions:
 
 1. Download the latest coursework file [here](https://github.com/COMS30106/assignment/releases/latest) to get started, unzip it and go to the root directory. **Do not move or rename any files.**
 2. To run this assignment execute: `./ailp.pl assignment2 part1`.
 2. The file `assignment2_12345.pl`contains a simple backtracking search predicate `solve_task/2`; you need to change this to apply A\* search.
-3. Update your candidate number in both filename and `candidate_number/1` predicate inside the file.
+3. Update your candidate number in both filename and the `candidate_number/1` predicate at the top of the file.
 4. Assignment 2 library file (`ailp/library/oscar_library.pl`) contains a simple command shell `shell/0` which might make interaction easier (you can invoke it with `?- shell.`), although you don't have to use it. In the lectures I demonstrated the following sequence of commands, which leave you out of energy without a charging station in sight so your only option is to `reset.` the board:
 
 		? reset.
