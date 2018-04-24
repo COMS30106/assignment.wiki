@@ -22,9 +22,9 @@ The assignment consists of three parts and an optional part, described below.
 part | required predicates
 -----|--------------------
 1    | `solve_task/2`
-2    | `find_identity/2`
-3    | `solve_task/2`, `find_identity/2`
-4    | `solve_task/2`, `find_identity/2`
+2    | `find_identity/1`
+3    | `solve_task/2`, `find_identity/1`
+4    | `solve_task/2`, `find_identity/1`
 
 2. You need to set up the grid world by calling `start/0`, `join_game/1`, `reset_game/0`, and `start_game/0`). After this, running your code should not require calling any other predicates except the predicates under 1.
 3. Your agent should not run out of energy when traveling the grid world with `solve_task/2` and discovering its identity with `find_identity/1`.
