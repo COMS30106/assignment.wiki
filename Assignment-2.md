@@ -11,9 +11,10 @@ The assignment consists of three parts and an optional part, described below.
     1. your program solves most of them,
     2. **without running out of fuel**,
     3. following more-or-less shortest paths,
-    4. on grid sizes that are slightly larger or smaller than 20, and
-    5. without relying on the internals of the provided library.
-3. Additional marks can be gained by doing the optional part. If you want to claim additional marks, please submit a short report in PDF explaining what you have done to merit them.
+    4. on grid sizes that are slightly larger or smaller than 20,
+    5. without relying on the internals of the provided library, and
+    6. fails whenever the task is not feasible.
+3. Additional marks can be gained by doing the optional part. If you want to claim additional marks, please submit a short report (up to 400 words) in PDF explaining what you have done to merit them.
 
 
 ### Further requirements ###
